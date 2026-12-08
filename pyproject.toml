@@ -7,8 +7,6 @@ requires-python = ">=3.10"
 dependencies = [
     "einops>=0.8.0",
     "huggingface_hub>=0.25.0",
-    "ipykernel>=6.29.5,<7.0.0",
-    "ipywidgets>=8.1.7",
     # 0.8 is a pre-release on PyPI, so the lower bound names it explicitly
     "nnsight>=0.8.0rc1,<0.9",
     "numpy>=1.24.0",
@@ -19,7 +17,9 @@ dependencies = [
     "tokenizers>=0.21.0",
     "torch>=2.0.0",
     "tqdm>=4.60.0",
-    "transformer-lens>=2.16.0,<4",
+    # ARENA fork: no <4 cap. ARENA uses TransformerLens 4 with the nnsight backend; only the transformerlens
+    # backend needs HookedTransformer (TransformerLens < 4).
+    "transformer-lens>=2.16.0",
     "transformers>=4.56.0",
 ]
 
