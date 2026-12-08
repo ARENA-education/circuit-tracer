@@ -17,8 +17,6 @@ dependencies = [
     "tokenizers>=0.21.0",
     "torch>=2.0.0",
     "tqdm>=4.60.0",
-    # ARENA fork: no <4 cap. ARENA uses TransformerLens 4 with the nnsight backend; only the transformerlens
-    # backend needs HookedTransformer (TransformerLens < 4).
     "transformer-lens>=2.16.0",
     "transformers>=4.56.0",
 ]
